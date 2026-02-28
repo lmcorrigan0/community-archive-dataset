@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+
+# Keep data shards tracked intentionally; ignore temp files only.
+data/**/tmp*
